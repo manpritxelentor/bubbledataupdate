@@ -1,0 +1,7 @@
+{
+  "Bubble": {
+    "BaseUrl": "https://my-bubble-application.bubbleapps.io/version-test",
+    "ApiToken": "PASTE_YOUR_BUBBLE_API_PRIVATE_KEY_HERE",
+    "TypeName": "Jobs"
+  }
+}

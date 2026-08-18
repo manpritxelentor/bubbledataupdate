@@ -1,0 +1,1239 @@
+{
+  "info": {
+    "_postman_id": "1b4c3e27-8077-4c5a-a90d-8251fd2c84c5",
+    "name": "Bubble Data API",
+    "description": "Please refer to our documentation at [https://manual.bubble.io/core-resources/api/the-bubble-api/the-data-api/data-api-requests](https://manual.bubble.io/core-resources/api/the-bubble-api/the-data-api/data-api-requests)\n\nFurther, any Bubble app’s OAS file can be generated at the following URL https://\\[appname\\].bubbleapps.io/version-test/api/1.1/meta/swagger.json",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20467277",
+    "_collection_link": "https://go.postman.co/collection/29722045-1b4c3e27-8077-4c5a-a90d-8251fd2c84c5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Retrieve record by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}",
+            "{{UID}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 14 Sep 2023 00:26:27 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-bubble-perf",
+              "value": "{\"total\":34.2,\"percents\":{\"top\":{\"bubble_cpu\":18.7,\"block\":79.2,\"capacity_rl\":0,\"other_pause\":0,\"pre_fiber\":1.2},\"sub\":{\"pp_userdb\":11.7,\"pp_wait_userdb\":0,\"http_request\":0,\"serverjson\":21.3,\"appserver_cache_misses_time\":0,\"redis\":53.1,\"fiber_queue\":7.6,\"capacity_wait\":3.7}},\"counts\":{\"pp_userdb\":1,\"http_request\":0,\"derived_build\":0,\"derived_cache_attempts\":1,\"derived_cache_memory_misses\":1,\"serverjson\":4,\"appserver_cache_attempts\":0,\"appserver_mem_cache_hits\":0,\"appserver_cache_hits\":0,\"appserver_cache_misses\":0,\"redis\":19,\"fiber_queue\":22,\"blocks\":21},\"misc\":{\"userdb_results\":1,\"userdb_data\":219,\"spent_time\":1957145}}"
+            },
+            {
+              "key": "x-bubble-capacity-used",
+              "value": "0.03 unit-seconds used"
+            },
+            {
+              "key": "x-bubble-capacity-limit",
+              "value": "0 ms slower"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "80647fa28fc81755-IAD"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"response\": {\n        \"Modified Date\": \"2023-05-24T10:06:48.034Z\",\n        \"Created Date\": \"2023-05-24T10:06:47.988Z\",\n        \"Created By\": \"1684922683684x201964121498989800\",\n        \"_id\": \"1684922807374x557117033171910660\"\n    }\n}"
+        },
+        {
+          "name": "Record not found",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 14 Sep 2023 00:31:48 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "cache-control",
+              "value": "max-age=1"
+            },
+            {
+              "key": "x-bubble-perf",
+              "value": "{\"total\":41.1,\"percents\":{\"top\":{\"bubble_cpu\":14.7,\"block\":82.4,\"capacity_rl\":0,\"other_pause\":0,\"pre_fiber\":1.1},\"sub\":{\"pp_userdb\":7.3,\"pp_wait_userdb\":0,\"http_request\":0,\"serverjson\":17.6,\"appserver_cache_misses_time\":0,\"redis\":35.7,\"fiber_queue\":6.9,\"capacity_wait\":19}},\"counts\":{\"pp_userdb\":1,\"http_request\":0,\"derived_build\":0,\"serverjson\":4,\"appserver_cache_attempts\":0,\"appserver_mem_cache_hits\":0,\"appserver_cache_hits\":0,\"appserver_cache_misses\":0,\"redis\":19,\"fiber_queue\":24,\"blocks\":23},\"misc\":{\"userdb_results\":1,\"userdb_data\":4,\"spent_time\":1907410}}"
+            },
+            {
+              "key": "x-bubble-capacity-used",
+              "value": "0.029 unit-seconds used"
+            },
+            {
+              "key": "x-bubble-capacity-limit",
+              "value": "0 ms slower"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "80648774af690774-IAD"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 404,\n    \"body\": {\n        \"status\": \"MISSING_DATA\",\n        \"message\": \"Missing object of type Product: object with id 1694651954085x324164227301993150 does not exist\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Make changes to a thing by ID",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "key1",
+              "value": "varying",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}",
+            "{{UID}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Price",
+                  "value": "20",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID}}"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": "plain",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 14 Sep 2023 00:37:35 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "x-bubble-perf",
+              "value": "{\"total\":54.5,\"percents\":{\"top\":{\"bubble_cpu\":20.3,\"block\":72.9,\"capacity_rl\":0,\"other_pause\":0,\"pre_fiber\":2.4},\"sub\":{\"pp_userdb\":9.2,\"pp_wait_userdb\":0,\"http_request\":0,\"serverjson\":22.1,\"appserver_cache_misses_time\":0,\"redis\":47.2,\"fiber_queue\":6.7,\"capacity_wait\":5.7}},\"counts\":{\"pp_userdb\":1,\"http_request\":0,\"derived_build\":0,\"serverjson\":8,\"appserver_cache_attempts\":0,\"appserver_mem_cache_hits\":0,\"appserver_cache_hits\":0,\"appserver_cache_misses\":0,\"redis\":28,\"fiber_queue\":32,\"blocks\":31},\"misc\":{\"userdb_results\":1,\"userdb_data\":264,\"spent_time\":2664243}}"
+            },
+            {
+              "key": "x-bubble-capacity-used",
+              "value": "0.041 unit-seconds used"
+            },
+            {
+              "key": "x-bubble-capacity-limit",
+              "value": "0 ms slower"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "80648fed2e01822d-IAD"
+            }
+          ],
+          "cookie": [],
+          "body": ""
+        },
+        {
+          "name": "Field(s) not found",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "isSale",
+                  "value": "no",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID}}"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 14 Sep 2023 00:37:17 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "cache-control",
+              "value": "max-age=1"
+            },
+            {
+              "key": "x-bubble-perf",
+              "value": "{\"total\":32.8,\"percents\":{\"top\":{\"bubble_cpu\":16.7,\"block\":76.2,\"capacity_rl\":0,\"other_pause\":0,\"pre_fiber\":4.6},\"sub\":{\"pp_userdb\":0,\"pp_wait_userdb\":0,\"http_request\":0,\"serverjson\":23.3,\"appserver_cache_misses_time\":0,\"redis\":40.7,\"fiber_queue\":6.9,\"capacity_wait\":22.6}},\"counts\":{\"pp_userdb\":0,\"http_request\":0,\"derived_build\":0,\"serverjson\":6,\"appserver_cache_attempts\":0,\"appserver_mem_cache_hits\":0,\"appserver_cache_hits\":0,\"appserver_cache_misses\":0,\"redis\":17,\"fiber_queue\":19,\"blocks\":18},\"misc\":{\"userdb_results\":0,\"userdb_data\":0,\"spent_time\":823846}}"
+            },
+            {
+              "key": "x-bubble-capacity-used",
+              "value": "0.013 unit-seconds used"
+            },
+            {
+              "key": "x-bubble-capacity-limit",
+              "value": "0 ms slower"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "80648f7f8f06822d-IAD"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 400,\n    \"body\": {\n        \"status\": \"ERROR\",\n        \"message\": \"Unrecognized field: isSale\"\n    }\n}"
+        },
+        {
+          "name": "User is not authorized to make changes",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Name",
+                  "value": "Chicago",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename1}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename1}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 14 Sep 2023 00:32:28 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "cache-control",
+              "value": "max-age=1"
+            },
+            {
+              "key": "x-bubble-perf",
+              "value": "{\"total\":33.2,\"percents\":{\"top\":{\"bubble_cpu\":16.3,\"block\":75.8,\"capacity_rl\":0,\"other_pause\":0,\"pre_fiber\":3.7},\"sub\":{\"pp_userdb\":0,\"pp_wait_userdb\":0,\"http_request\":0,\"serverjson\":19.7,\"appserver_cache_misses_time\":0,\"redis\":40.7,\"fiber_queue\":7.3,\"capacity_wait\":21.9}},\"counts\":{\"pp_userdb\":0,\"http_request\":0,\"derived_build\":0,\"serverjson\":4,\"appserver_cache_attempts\":0,\"appserver_mem_cache_hits\":0,\"appserver_cache_hits\":0,\"appserver_cache_misses\":0,\"redis\":16,\"fiber_queue\":18,\"blocks\":17},\"misc\":{\"userdb_results\":0,\"userdb_data\":0,\"spent_time\":809669}}"
+            },
+            {
+              "key": "x-bubble-capacity-used",
+              "value": "0.012 unit-seconds used"
+            },
+            {
+              "key": "x-bubble-capacity-limit",
+              "value": "0 ms slower"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "80648874287b5716-IAD"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"error_class\": \"Unauthorized\",\n    \"args\": {\n        \"code\": \"1694652007301x740834221178934300\"\n    },\n    \"message\": null,\n    \"translation\": \"You do not have permission to modify this object\"\n}"
+        },
+        {
+          "name": "Record not found",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Price",
+                  "value": "20",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 14 Sep 2023 00:38:09 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "cache-control",
+              "value": "max-age=1"
+            },
+            {
+              "key": "x-bubble-perf",
+              "value": "{\"total\":40.7,\"percents\":{\"top\":{\"bubble_cpu\":16.5,\"block\":66.1,\"capacity_rl\":0,\"other_pause\":0,\"pre_fiber\":13.8},\"sub\":{\"pp_userdb\":7.4,\"pp_wait_userdb\":0,\"http_request\":0,\"serverjson\":19.1,\"appserver_cache_misses_time\":0,\"redis\":34.9,\"fiber_queue\":17,\"capacity_wait\":17.2}},\"counts\":{\"pp_userdb\":1,\"http_request\":0,\"derived_build\":0,\"serverjson\":4,\"appserver_cache_attempts\":0,\"appserver_mem_cache_hits\":0,\"appserver_cache_hits\":0,\"appserver_cache_misses\":0,\"redis\":16,\"fiber_queue\":18,\"blocks\":17},\"misc\":{\"userdb_results\":1,\"userdb_data\":4,\"spent_time\":2008477}}"
+            },
+            {
+              "key": "x-bubble-capacity-used",
+              "value": "0.031 unit-seconds used"
+            },
+            {
+              "key": "x-bubble-capacity-limit",
+              "value": "0 ms slower"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "CF-Cache-Status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "CF-RAY",
+              "value": "806490c4a88b9c16-IAD"
+            },
+            {
+              "key": "Content-Encoding",
+              "value": "br"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 404,\n    \"body\": {\n        \"status\": \"MISSING_DATA\",\n        \"message\": \"Missing object of type Product: object with id 1684922807374x557117033171910661 does not exist\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Replace a thing by ID",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "key",
+              "value": "varying",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}",
+            "{{UID}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Price",
+                  "value": "20",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID}}"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": ""
+        },
+        {
+          "name": "Field not found",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "isSale",
+                  "value": "No",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID}}"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 400,\n    \"body\": {\n        \"status\": \"ERROR\",\n        \"message\": \"Unrecognized field: isSale\"\n    }\n}"
+        },
+        {
+          "name": "User is not authorized to make change",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Name",
+                  "value": "Chicago",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename1}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename1}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"error_class\": \"Unauthorized\",\n    \"args\": {\n        \"code\": \"1694652212963x266103183714653920\"\n    },\n    \"message\": null,\n    \"translation\": \"You do not have permission to modify this object\"\n}"
+        },
+        {
+          "name": "Record not found",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Price",
+                  "value": "20",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 404,\n    \"body\": {\n        \"status\": \"MISSING_DATA\",\n        \"message\": \"Missing object of type Product: object with id 1694651954085x324164227301993150 does not exist\"\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete a thing",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID}}",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}",
+            "{{UID}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Record not found",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 404,\n    \"body\": {\n        \"status\": \"MISSING_DATA\",\n        \"message\": \"Missing object of type Product: object with id 1694651954085x324164227301993150 does not exist\"\n    }\n}"
+        },
+        {
+          "name": "User is not authorized to make change",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename1}}/{{UID1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename1}}",
+                "{{UID1}}"
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"error_class\": \"Unauthorized\",\n    \"args\": {\n        \"code\": \"1694652280388x953701001835068300\"\n    },\n    \"message\": null,\n    \"translation\": \"You do not have permission to delete this object\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create a thing",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "key",
+              "value": "varying",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Price",
+                  "value": "20",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"status\": \"success\",\n    \"id\": \"1694652298244x769648193569663700\"\n}"
+        },
+        {
+          "name": "User is not authorized to make change",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Name",
+                  "value": "Miami",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename1}}",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename1}}"
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"error_class\": \"Unauthorized\",\n    \"args\": {\n        \"code\": \"1694652318655x877902990211342500\"\n    },\n    \"message\": null,\n    \"translation\": \"Permission denied: cannot create this object\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Bulk create things",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"key1\": “value”, \"key2\": “value”}\n{\"key1\": “value”, \"key2\": “value”}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/bulk",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}",
+            "bulk"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"Price\": 20, \"Name\": \"Product 1\"}\n{\"Price\": 30, \"Name\": \"Product 2\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/bulk",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "bulk"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\"status\":\"success\",\"id\":\"1694652436645x205231771831730460\"}\n{\"status\":\"success\",\"id\":\"1694652436646x422404572565203700\"}"
+        },
+        {
+          "name": "Wrong content-type",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "Price",
+                  "value": "20",
+                  "type": "text"
+                },
+                {
+                  "key": "Name",
+                  "value": "Product 1",
+                  "type": "text"
+                },
+                {
+                  "key": "Price",
+                  "value": "30",
+                  "type": "text"
+                },
+                {
+                  "key": "Name",
+                  "value": "Product 2",
+                  "type": "text"
+                }
+              ],
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/bulk",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "bulk"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 400,\n    \"body\": {\n        \"status\": \"ERROR\",\n        \"message\": \"Expecting a newline-seperated list of JSON objects.  Make sure the Content-Type header is text/plain\"\n    }\n}"
+        },
+        {
+          "name": "Could not parse as JSON",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"key1\": “value”, \"key2\": “value”}\n{\"key1\": “value”, \"key2\": “value”}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://{{URL}}/api/1.1/obj/{{typename}}/bulk",
+              "protocol": "https",
+              "host": [
+                "{{URL}}"
+              ],
+              "path": [
+                "api",
+                "1.1",
+                "obj",
+                "{{typename}}",
+                "bulk"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "Text",
+          "header": [],
+          "cookie": [],
+          "body": "{\"status\":\"error\",\"message\":\"Could not parse as JSON: {\\\"key1\\\": “value”, \\\"key2\\\": “value”}\"}\n{\"status\":\"error\",\"message\":\"Could not parse as JSON: {\\\"key1\\\": “value”, \\\"key2\\\": “value”}\"}"
+        }
+      ]
+    },
+    {
+      "name": "Get a list of things",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": []
+        },
+        "url": {
+          "raw": "https://{{URL}}/api/1.1/obj/{{typename}}?key&constraint type&Value&cursor&limit&sort_field&exclude_remaining",
+          "protocol": "https",
+          "host": [
+            "{{URL}}"
+          ],
+          "path": [
+            "api",
+            "1.1",
+            "obj",
+            "{{typename}}"
+          ],
+          "query": [
+            {
+              "key": "key",
+              "value": null,
+              "description": "The key to which you want to apply the constraint"
+            },
+            {
+              "key": "constraint type",
+              "value": null,
+              "description": "The type of constraint to apply"
+            },
+            {
+              "key": "Value",
+              "value": null,
+              "description": "The value the constraint should compare to"
+            },
+            {
+              "key": "cursor",
+              "value": null,
+              "description": "Start from item #"
+            },
+            {
+              "key": "limit",
+              "value": null,
+              "description": "Show item until #"
+            },
+            {
+              "key": "sort_field",
+              "value": null,
+              "description": "The field you want to sort by"
+            },
+            {
+              "key": "exclude_remaining",
+              "value": null,
+              "description": "Don't count all remaining items"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "URL",
+      "value": "my-bubble-application.bubbleapps.io/version-test",
+      "type": "string"
+    },
+    {
+      "key": "typename",
+      "value": "Product",
+      "type": "string"
+    },
+    {
+      "key": "UID",
+      "value": "1684922807374x557117033171910660",
+      "type": "string"
+    },
+    {
+      "key": "UID1",
+      "value": "1694651954085x324164227301993150",
+      "type": "string"
+    },
+    {
+      "key": "typename1",
+      "value": "City",
+      "type": "string"
+    }
+  ]
+}
